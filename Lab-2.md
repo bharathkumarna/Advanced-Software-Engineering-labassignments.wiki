@@ -11,6 +11,7 @@ Register Wireframe:
 Home Wireframe
 
 ![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-2/documentation/home_wireframe.png)
+
 ### Question 2:
 Login: Create 2 buttons login, register.  
 * On clicking register button, page needs to transition to register page.  
@@ -31,7 +32,9 @@ Home: Home page should use external web service to mark Start and End Points usi
 ### Brief Description about your implementation:
 The user is allowed to enter start and end point. Using google API's, the driving directions from start to end point is displayed. Autocomplete feature has been enabled for input by including places libraries in API source. The weather is displayed for both start and end points using OpenWeatherMap API. Once the JSON file is loaded, necessary details such as temperature and weather description are shown.
 ### Screenshot:
+Autocomplete feature:
 ![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-2/documentation/Autocomplete.png)
+Directions and Weather:
 ![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-2/documentation/directions%20and%20weather.png)
 ### Question 5:
 Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/ 
