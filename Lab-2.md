@@ -19,7 +19,7 @@ Login: Create 2 buttons login, register.
 * On clicking register button, page needs to transition to register page.  
 * On clicking login, it navigates to home page.
 
- ### Brief Description about your implementation:
+### Brief Description about your implementation:
 In login page, two buttons are created and labeled as login and register. On clicking register, it navigates to register page. On clicking login, login form is displayed which is initially hidden using visibility function. Once login form is completed, it navigates to home page.
 
 ### Screenshot:
@@ -50,7 +50,7 @@ Directions and Weather:
 ### Question 5:
 Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint http://www.jslint.com/
 
- ### Brief Description about your implementation:
+### Brief Description about your implementation:
 JavaScript code quality is checked using online tool JSLint.
 
 ### Screenshot:
