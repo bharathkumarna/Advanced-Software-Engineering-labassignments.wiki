@@ -18,9 +18,8 @@ Home Wireframe
 Login: Create 2 buttons login, register.  
 * On clicking register button, page needs to transition to register page.  
 * On clicking login, it navigates to home page.
-********
- 
-### Brief Description about your implementation:
+**********
+ ### Brief Description about your implementation:
 In login page, two buttons are created and labeled as login and register. On clicking register, it navigates to register page. On clicking login, login form is displayed which is initially hidden using visibility function. Once login form is completed, it navigates to home page.
 
 ### Screenshot:
@@ -39,7 +38,6 @@ In register page, a form is displayed which allows user to enter his/her details
 ### Question 4:
 Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input. 
 ************
-
 ### Brief Description about your implementation:
 The user is allowed to enter start and end point. Using google API's, the driving directions from start to end point is displayed. Autocomplete feature has been enabled for input by including places libraries in API source. The weather is displayed for both start and end points using OpenWeatherMap API. Once the JSON file is loaded, necessary details such as temperature and weather description are shown.
 
