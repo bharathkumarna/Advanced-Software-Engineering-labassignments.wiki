@@ -40,9 +40,9 @@ Created Wireframes using various shapes from wireframe template in Microsoft Vis
 
 ![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-3/documentation/Login_Wireframe.png)
 
-[Register Wireframe](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-3/documentation/register.png)
+[Register Wireframe](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-3/documentation/register_wireframe.png)
 
-![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-3/documentation/register.png)
+![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-3/documentation/register_wireframe.png)
 
 [Home Wireframe](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-3/documentation/home_wireframe.png)
 
