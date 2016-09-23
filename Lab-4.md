@@ -3,7 +3,7 @@ Create an Android App that uses any API and the app must have a login page and o
 *******************
 ### Screenshot:
 ## Login Page:
-Two text fields are created to input username and password. The default credentials are admin(bharath) and admin(bharath).On clicking on Sign in button it redirects to home page.
+Two text fields are created to input username and password. The default credentials are login(bharath) and password(bharath).On clicking on Sign in button it redirects to home page.
 
 ![](https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-4/documentation/Login_Page.png)
 
