@@ -22,6 +22,7 @@ Home page should have a Mashup using at least Two Web Services. Also create a mo
 2. To get that particular product information, we use product lookup API from Walmart Open API by passing the barcode result as input. The product name and price are displayed.
 3. To display recent review about product, we use reviews API from Walmart Open API by passing the identified Walmart item id as input.
 4. Sentiment analysis on review is shown using uClassify API by passing the review as input.
+
 ##Screenshot:
 
 ###Sample Product:
