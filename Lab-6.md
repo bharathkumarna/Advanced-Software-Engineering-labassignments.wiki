@@ -8,7 +8,7 @@ Created a signup page with basic details like Full Name, Username, Password, Ema
 
 <img src="https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-6/documentation/Signup.png" height=500>
 ###Dialog Box:
-Dialog Box is shown to user with options such as Take photo and Choose from Gallery by creating AlertDialog.
+Once the user selects the image button, a dialog Box is shown to user with options such as Take photo and Choose from Gallery by creating AlertDialog.
 
 <img src="https://github.com/bharathkumarna/ase_labassignments/blob/master/Lab-6/documentation/Builder.png" height=500>
 ###Get Image from Camera:
